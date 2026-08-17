@@ -6,15 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:martindroguettrobledo@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
+<a href="https://www.linkedin.com/in/martindroguett/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2"></a>&nbsp;<a href="mailto:martindroguettrobledo@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335"></a>&nbsp;<a href="https://www.instagram.com/drog_ett/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F"></a>
 </p>
-
----
 
 ## About me
 
@@ -84,25 +77,14 @@ One of my biggest (professional) interests is AI. I find it awesome to develop t
 
 ---
 
-<h2 align="center">Projects</h2>
-
 <table align="center">
 <tr>
-<td width="33%">
-  <a href="https://github.com/martindroguett/Proyecto-Samsung-Innovacien">
-    <img src="https://github-readme-stats-theta-ten-24.vercel.app/api/pin/?username=martindroguett&repo=Proyecto-Samsung-Innovacien&theme=tokyonight&hide_border=true" alt="Samsung Innovation Campus Project">
-  </a>
-</td>
-<td width="33%">
-  <a href="https://github.com/martindroguett/MallaInteractivaUCN">
-    <img src="https://github-readme-stats-theta-ten-24.vercel.app/api/pin/?username=martindroguett&repo=MallaInteractivaUCN&theme=tokyonight&hide_border=true" alt="Malla Interactiva UCN">
-  </a>
-</td>
-<td width="33%">
-  <a href="https://github.com/martindroguett/dj-personal">
-    <img src="https://github-readme-stats-theta-ten-24.vercel.app/api/pin/?username=martindroguett&repo=dj-personal&theme=tokyonight&hide_border=true" alt="DJ-Personal">
-  </a>
-</td>
+<td width="50%"><a href="https://github.com/martindroguett/Proyecto-Samsung-Innovacien"><img src="https://github-readme-stats-theta-ten-24.vercel.app/api/pin/?username=martindroguett&repo=Proyecto-Samsung-Innovacien&theme=tokyonight&hide_border=true" alt="Samsung Innovation Campus Project"></a></td>
+<td width="50%"><a href="https://github.com/martindroguett/MallaInteractivaUCN"><img src="https://github-readme-stats-theta-ten-24.vercel.app/api/pin/?username=martindroguett&repo=MallaInteractivaUCN&theme=tokyonight&hide_border=true" alt="Malla Interactiva UCN"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/martindroguett/dj-personal"><img src="https://github-readme-stats-theta-ten-24.vercel.app/api/pin/?username=martindroguett&repo=dj-personal&theme=tokyonight&hide_border=true" alt="DJ-Personal"></a></td>
+<td width="50%"><a href="https://github.com/martindroguett/Analisis-Wikipedia"><img src="https://github-readme-stats-theta-ten-24.vercel.app/api/pin/?username=martindroguett&repo=Analisis-Wikipedia&theme=tokyonight&hide_border=true" alt="Análisis Wikipedia"></a></td>
 </tr>
 </table>
 
@@ -122,15 +104,7 @@ One of my biggest (professional) interests is AI. I find it awesome to develop t
 <p align="center">Feel free to reach out for anything!</p>
 
 <p align="center">
-  <a href="mailto:martindroguettrobledo@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <a href="https://www.linkedin.com/in/martindroguett/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://www.instagram.com/drog_ett/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-  </a>
+<a href="https://www.linkedin.com/in/martindroguett/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2"></a>&nbsp;<a href="mailto:martindroguettrobledo@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335"></a>&nbsp;<a href="https://www.instagram.com/drog_ett/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F"></a>
 </p>
 
-<p align="center"><i>Open to software engineering and data science internships.</i></p>
+<p align="center"><i>Open to software engineering and data science internships or project.</i></p>
